@@ -2,4 +2,8 @@ Holis
 
 Día 2 modificando rama
 
+<<<<<<< Updated upstream
 Día 3 modificando rama features
+=======
+Día 3 modificando docentes
+>>>>>>> Stashed changes
